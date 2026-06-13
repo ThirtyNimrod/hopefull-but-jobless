@@ -216,3 +216,11 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# References
+reference/
+
+# Job hunt — personal data (salary, full resume, application history)
+profile/
+tracker/
+output/
